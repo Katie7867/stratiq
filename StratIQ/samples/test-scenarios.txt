@@ -1,0 +1,29 @@
+STRATIQ TEST SCENARIOS
+
+1. Business Input Tests:
+
+- Insurance company experiencing delays in claims processing and increased customer complaints.
+
+- Multiple claims submitted within a short period with incomplete documentation and inconsistent details.
+
+- Retail business experiencing high website traffic but low conversion rates.
+
+
+2. Document Upload Tests:
+
+HIGH RISK CLAIM:
+Use sample-claim-high-risk.txt
+
+CLEAN CLAIM:
+Use sample-claim-clean.txt
+
+
+3. Edge Cases:
+
+- Leave input empty
+- Upload wrong file type
+- Upload empty file
+
+
+Purpose:
+These scenarios demonstrate fraud detection, compliance analysis, and operational insights.

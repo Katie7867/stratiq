@@ -1,0 +1,9 @@
+Claim ID: CLM-2024-0201
+Customer: J. Smith
+Claim Amount: R5,000
+Policy Limit: R10,000
+
+Incident Description:
+Vehicle rear-ended at traffic light.
+Police report attached.
+Repair invoice included.

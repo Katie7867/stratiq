@@ -1,0 +1,12 @@
+Claim ID: CLM-2024-0305
+Customer: Unknown
+Claim Amount: R25,000
+Policy Limit: R10,000
+
+Incident Description:
+Customer claims theft of vehicle.
+No police report provided.
+No supporting documents.
+
+Notes:
+Policy activated 3 days before claim.
